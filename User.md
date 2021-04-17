@@ -1,5 +1,8 @@
 (r) - required field
+
 (h) - comes in headers
+
+***
 
 POST user/login
 
