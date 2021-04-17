@@ -7,6 +7,8 @@ POST user/login
 * password (r): string // password for current user
 * token (r): string // recaptcha token
 
+***
+
 POST user/register
 
 * login (r): string // nickname or any other valid string to login
@@ -14,10 +16,14 @@ POST user/register
 * password (r): string // password for current user
 * token (r): string // recaptcha token
 
+***
+
 GET user/validate
 _not implemented_
 
 * token (h r): string // JWT token
+
+***
 
 PUT user
 _not implemented_
